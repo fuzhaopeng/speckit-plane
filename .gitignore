@@ -1,0 +1,19 @@
+# Local project records and secrets (never committed)
+local/
+
+# Per-user Plane settings
+.plane/local.yaml
+
+# Claude Code machine-local settings
+.claude/settings.local.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+
+# OS
+.DS_Store
